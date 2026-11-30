@@ -1126,6 +1126,22 @@ def build_summary(ctx: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def version_assets(readme: str) -> str:
+    """Append a content hash to every local asset URL so GitHub's image proxy
+    (camo) cannot keep serving a stale SVG after the file changes."""
+    import hashlib
+
+    def add(m: "re.Match[str]") -> str:
+        path = os.path.join(ROOT, m.group(1))
+        if not os.path.isfile(path):
+            return m.group(0)
+        with open(path, "rb") as f:
+            digest = hashlib.sha1(f.read()).hexdigest()[:10]
+        return f"{m.group(1)}?v={digest}"
+
+    return re.sub(r"(assets/[\w.-]+\.svg)(?!\?)", add, readme)
+
+
 # ─────────────────────────────────────────── main
 def assign_slugs(repos: list[dict]) -> None:
     """Filesystem-safe, UNIQUE card slugs (a collision would overwrite a card)."""
@@ -1230,7 +1246,9 @@ def main() -> int:
             os.remove(os.path.join(ASSETS, f))
 
     # README + machine-readable summary
-    readme = build_readme(ctx)
+    # assets must be written before the README is versioned against them
+    validate_assets()
+    readme = version_assets(build_readme(ctx))
     summary = build_summary(ctx)
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write(readme)

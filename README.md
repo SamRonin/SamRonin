@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Sam Ronin — Code Ronin" width="100%" />
+  <img src="assets/banner.svg?v=c11a9e106c" alt="Sam Ronin — Code Ronin" width="100%" />
 </div>
 
 <div align="center">
-  <img src="assets/typing.svg" alt="terminal" width="100%" />
+  <img src="assets/typing.svg?v=8054fc43f6" alt="terminal" width="100%" />
 </div>
 
 <div align="center">
@@ -19,7 +19,7 @@
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/swords.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;RONIN &nbsp;·&nbsp; The short version
 
@@ -33,40 +33,40 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
   </p>
 </div>
 
-<img src="assets/stats.svg" alt="stats" width="100%" />
+<img src="assets/stats.svg?v=f34b815aa3" alt="stats" width="100%" />
 
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SamRonin&theme=radical&hide_border=true&background=101014&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=F2EAD9&dates=B9B3A5" width="48%" />
   <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamRonin&layout=compact&theme=radical&hide_border=true&bg_color=101014&title_color=E63946&text_color=F2EAD9" width="48%" />
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Arsenal
 
-<img src="assets/stack.svg" alt="tech stack" width="100%" />
+<img src="assets/stack.svg?v=feb51c72cd" alt="tech stack" width="100%" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/package.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Featured work
 
 <!-- AUTO:FEATURED — regenerated from the GitHub API by .github/workflows/update-profile.yml -->
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/SamRonin/dropshrink"><img src="assets/card_dropshrink.svg" alt="dropshrink" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/downwise"><img src="assets/card_downwise.svg" alt="downwise" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/SamRonin/dropshrink"><img src="assets/card_dropshrink.svg?v=13d931f39f" alt="dropshrink" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/downwise"><img src="assets/card_downwise.svg?v=4e9aee3ef7" alt="downwise" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/SamRonin/profilepack"><img src="assets/card_profilepack.svg" alt="profilepack" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/Page2LLM"><img src="assets/card_page2llm.svg" alt="Page2LLM" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/SamRonin/profilepack"><img src="assets/card_profilepack.svg?v=981921de77" alt="profilepack" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/Page2LLM"><img src="assets/card_page2llm.svg?v=c08db46fbf" alt="Page2LLM" width="100%" /></a></td>
   </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// The record
 
-<img src="assets/activity.svg" alt="contribution activity" width="100%" />
+<img src="assets/activity.svg?v=f1f9ddbe64" alt="contribution activity" width="100%" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/compass.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Code of the road
 
@@ -87,7 +87,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
   </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/terminal.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Currently
 
@@ -101,7 +101,7 @@ sam@ronin:~$ status
   ▸ open to    collabs       local-first tools, RTL/Persian UX, MV3 extensions
 ```
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/send.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Reach out
 
@@ -124,7 +124,7 @@ sam@ronin:~$ status
 <br />
 
 <div align="center">
-  <img src="assets/footer.svg" alt="" width="100%" />
+  <img src="assets/footer.svg?v=399374a92b" alt="" width="100%" />
   <br /><br />
   <samp>RONIN &nbsp;·&nbsp; build things &nbsp;·&nbsp; keep them local</samp>
 </div>
