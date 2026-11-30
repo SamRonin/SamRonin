@@ -961,6 +961,7 @@ def build_readme(ctx: dict) -> str:
   [![Location](https://img.shields.io/badge/TEHRAN-IRAN-F2EAD9?style=flat-square&labelColor=101014)](#)
   [![Followers](https://img.shields.io/github/followers/{login}?style=flat-square&labelColor=101014&color=F2EAD9&logo=github&logoColor=F2EAD9)](https://github.com/{login}?tab=followers)
   [![Last commit](https://img.shields.io/github/last-commit/{login}/{login}?style=flat-square&labelColor=101014&color=E63946)](https://github.com/{login}/{login}/commits/main)
+  [![Visitors](https://komarev.com/ghpvc/?username={login}&label=PROFILE%20VIEWS&style=flat-square&color=E63946)](#)
 
 </div>
 
@@ -979,6 +980,11 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 </div>
 
 <img src="assets/stats.svg" alt="stats" width="100%" />
+
+<div align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user={login}&theme=radical&hide_border=true&background=101014&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=F2EAD9&dates=B9B3A5" width="48%" />
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username={login}&layout=compact&theme=radical&hide_border=true&bg_color=101014&title_color=E63946&text_color=F2EAD9" width="48%" />
+</div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
