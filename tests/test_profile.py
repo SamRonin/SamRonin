@@ -322,6 +322,7 @@ class EndToEndOffline(GeneratorTestCase):
 
         readme = gen.build_readme(ctx)
         summary = gen.build_summary(ctx)
+        self.assertIn("## Recent work", summary)  # summary is actually produced
         gen.validate_assets()                       # must not raise
 
         # every written SVG is well-formed XML

@@ -514,7 +514,7 @@ def build_stats(data: dict, repos: list[dict]) -> list[tuple[str, str, str]]:
 # ─────────────────────────────────────────── assets
 def banner(est_year: int | None = None) -> None:
     est_year = est_year or dt.date.today().year
-    defs = f'''
+    defs = '''
     <radialGradient id="sunG" cx="42%" cy="34%" r="72%">
       <stop offset="0" stop-color="#FF5A68"/><stop offset="0.55" stop-color="#D62828"/>
       <stop offset="1" stop-color="#7E1111"/>
@@ -630,7 +630,7 @@ def banner(est_year: int | None = None) -> None:
       <path d="M24 46v-22h22"/><path d="M1256 374v22h-22"/>
     </g>
     <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="17.5" stroke="#F2EAD9" stroke-opacity="0.1" stroke-width="1.5"/>
-  </g>''')
+  </g>''', defs)
 
 
 def divider() -> None:
@@ -941,8 +941,8 @@ def build_readme(ctx: dict) -> str:
     cur = []
     for r in cards[:3]:
         cur.append(f'  ▸ shipping   {r["name"]:<14} {clip(r.get("description") or "", 44)}')
-    cur.append(f'  ▸ learning   Rust          ownership, memory model, zero-cost abstractions')
-    cur.append(f'  ▸ open to    collabs       local-first tools, RTL/Persian UX, MV3 extensions')
+    cur.append('  ▸ learning   Rust          ownership, memory model, zero-cost abstractions')
+    cur.append('  ▸ open to    collabs       local-first tools, RTL/Persian UX, MV3 extensions')
 
     return f'''<div align="center">
   <img src="assets/banner.svg" alt="Sam Ronin — Code Ronin" width="100%" />
@@ -1077,7 +1077,7 @@ def build_summary(ctx: dict) -> str:
     lines = [
         f"# {one(u.get('name') or u['login'])} — profile snapshot",
         "",
-        f"> Auto-generated from public GitHub data on every scheduled build.",
+        "> Auto-generated from public GitHub data on every scheduled build.",
         "",
         f"- **Handle:** [{u['login']}](https://github.com/{u['login']})",
         f"- **Bio:** {one(u.get('bio'))}",

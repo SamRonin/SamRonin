@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" fill="none" role="img" aria-label="SamRonin profile asset"><defs></defs><style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:Inter,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" fill="none" role="img" aria-label="SamRonin profile asset"><defs>
+    <radialGradient id="sunG" cx="42%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#FF5A68"/><stop offset="0.55" stop-color="#D62828"/>
+      <stop offset="1" stop-color="#7E1111"/>
+    </radialGradient>
+    <radialGradient id="haloG" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#44171A"/><stop offset="0.5" stop-color="#180C0D"/>
+      <stop offset="1" stop-color="#0B0B0D"/>
+    </radialGradient>
+    <pattern id="gridP" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#F2EAD9" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="frameClip"><rect width="1280" height="420" rx="18"/></clipPath>
+    <clipPath id="sunClip"><circle cx="0" cy="0" r="112"/></clipPath>
+  </defs><style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:Inter,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif}</style>
   <g clip-path="url(#frameClip)">
     <rect width="1280" height="420" fill="#0B0B0D"/>
     <rect width="1280" height="420" fill="url(#gridP)"/>
