@@ -12,7 +12,7 @@
   [![Local-first](https://img.shields.io/badge/LOCAL--FIRST-100%25-E63946?style=flat-square&labelColor=101014)](#)
   [![Telemetry](https://img.shields.io/badge/TELEMETRY-ZERO-E63946?style=flat-square&labelColor=101014)](#)
   [![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSamRonin&query=%24.public_repos&label=PUBLIC%20REPOS&style=flat-square&labelColor=101014&color=F2EAD9)](#)
-  [![Location](https://img.shields.io/badge/TEHRAN-IRAN-F2EAD9?style=flat-square&labelColor=101014)](#)
+  [![Location](https://img.shields.io/badge/TEHRAN--IRAN-F2EAD9?style=flat-square&labelColor=101014)](#)
   [![Followers](https://img.shields.io/github/followers/SamRonin?style=flat-square&labelColor=101014&color=F2EAD9&logo=github&logoColor=F2EAD9)](https://github.com/SamRonin?tab=followers)
   [![Last commit](https://img.shields.io/github/last-commit/SamRonin/SamRonin?style=flat-square&labelColor=101014&color=E63946)](https://github.com/SamRonin/SamRonin/commits/main)
   [![Visitors](https://komarev.com/ghpvc/?username=SamRonin&label=PROFILE%20VIEWS&style=flat-square&color=E63946)](#)

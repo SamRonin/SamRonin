@@ -35,11 +35,20 @@ jobs:
       - name: Run offline test-suite (no network, no token)
         run: python3 -m unittest discover -s tests -v
 
+      - name: Require PROFILE_TOKEN secret
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_TOKEN" ]; then
+            echo "::error::PROFILE_TOKEN secret is missing; the contribution count needs a fixed token so local and CI runs agree"
+            exit 1
+          fi
+
       - name: Regenerate assets and README from live GitHub data
         env:
           # a repo-scoped token; only needs read access to public data,
           # but a PAT also lifts the anonymous API rate limit
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           PROFILE_LOGIN: SamRonin
         run: python3 scripts/profile.py
 

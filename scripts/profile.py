@@ -511,6 +511,27 @@ def build_stats(data: dict, repos: list[dict]) -> list[tuple[str, str, str]]:
             ("00", "TELEMETRY", "local-first by design")]
 
 
+
+# ─────────────────────────────────────────── location (from the GitHub profile)
+PLACE: list[str] = []  # set by main() from the user's GitHub `location` field
+
+
+def set_place(location: str | None) -> None:
+    parts = [x.strip().upper() for x in re.split(r"[/,]", location or "") if x.strip()]
+    PLACE[:] = parts[:2]
+
+
+def place_label(sep: str) -> str:
+    return sep.join(PLACE) if PLACE else "EARTH"
+
+
+def place_badge() -> str:
+    """shields.io static badge text: '-' must be doubled, spaces become '_'."""
+    from urllib.parse import quote
+    msg = "-".join(PLACE) if PLACE else "EARTH"
+    return quote(msg.replace("-", "--").replace(" ", "_"), safe="_-")
+
+
 # ─────────────────────────────────────────── assets
 def banner(est_year: int | None = None) -> None:
     est_year = est_year or dt.date.today().year
@@ -611,7 +632,7 @@ def banner(est_year: int | None = None) -> None:
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.3s" dur="0.7s" fill="freeze"/>
-      <text x="76" y="356" class="m" font-size="12.5" fill="#8C8779" letter-spacing="2.4">TEHRAN · IRAN</text>
+      <text x="76" y="356" class="m" font-size="12.5" fill="#8C8779" letter-spacing="2.4">{esc(place_label(" · "))}</text>
       <text x="220" y="356" class="m" font-size="12.5" fill="#E63946" letter-spacing="2.4">//</text>
       <text x="248" y="356" class="m" font-size="12.5" fill="#8C8779" letter-spacing="2.4">BUILDING SINCE {est_year}</text>
       <text x="478" y="356" class="m" font-size="12.5" fill="#E63946" letter-spacing="2.4">//</text>
@@ -899,7 +920,7 @@ def footer_asset() -> None:
   <text x="500" y="46" class="m" font-size="11.5" fill="{DIM}" letter-spacing="1.7">SHIPPED IN PUBLIC</text>
   <text x="660" y="46" class="m" font-size="11.5" fill="{RED}" letter-spacing="1.7">·</text>
   <text x="676" y="46" class="m" font-size="11.5" fill="{DIM}" letter-spacing="1.7">KEPT LOCAL</text>
-  <text x="1280" y="46" class="m" font-size="11.5" fill="{MUTED}" letter-spacing="1.6" text-anchor="end">TEHRAN, IRAN</text>
+  <text x="1280" y="46" class="m" font-size="11.5" fill="{MUTED}" letter-spacing="1.6" text-anchor="end">{esc(place_label(", "))}</text>
   <path d="M1160 38 h9 v9 z" fill="{RED}" opacity="0.9"/>
   <circle cx="640" cy="64" r="2.2" fill="{RED}">
     <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
@@ -958,7 +979,7 @@ def build_readme(ctx: dict) -> str:
   [![Local-first](https://img.shields.io/badge/LOCAL--FIRST-100%25-E63946?style=flat-square&labelColor=101014)](#)
   [![Telemetry](https://img.shields.io/badge/TELEMETRY-ZERO-E63946?style=flat-square&labelColor=101014)](#)
   [![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F{login}&query=%24.public_repos&label=PUBLIC%20REPOS&style=flat-square&labelColor=101014&color=F2EAD9)](#)
-  [![Location](https://img.shields.io/badge/TEHRAN-IRAN-F2EAD9?style=flat-square&labelColor=101014)](#)
+  [![Location](https://img.shields.io/badge/{place_badge()}-F2EAD9?style=flat-square&labelColor=101014)](#)
   [![Followers](https://img.shields.io/github/followers/{login}?style=flat-square&labelColor=101014&color=F2EAD9&logo=github&logoColor=F2EAD9)](https://github.com/{login}?tab=followers)
   [![Last commit](https://img.shields.io/github/last-commit/{login}/{login}?style=flat-square&labelColor=101014&color=E63946)](https://github.com/{login}/{login}/commits/main)
   [![Visitors](https://komarev.com/ghpvc/?username={login}&label=PROFILE%20VIEWS&style=flat-square&color=E63946)](#)
@@ -1196,6 +1217,7 @@ def main() -> int:
     }
 
     # assets
+    set_place(data["user"].get("location"))
     banner(est_year); divider(); typing(); footer_asset()
     stats_asset(ctx["stats"]); stack_asset(ctx["stack"])
     activity_asset(data["weeks"], data["total_contribs"])
