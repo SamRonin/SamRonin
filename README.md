@@ -40,6 +40,10 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
   <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamRonin&layout=compact&theme=radical&hide_border=true&bg_color=101014&title_color=E63946&text_color=F2EAD9" width="48%" />
 </div>
 
+<div align="center">
+  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=SamRonin&theme=flat&no-frame=true&column=7&margin-w=12&margin-h=12" width="100%" />
+</div>
+
 <img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// Arsenal
