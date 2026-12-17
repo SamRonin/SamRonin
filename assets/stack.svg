@@ -6,12 +6,12 @@
     <rect x="26" y="56" width="104" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
     <rect x="26" y="64" width="3" height="16" rx="1.5" fill="#E63946" fill-opacity="0.85"/>
     <text x="41" y="78" class="m" font-size="13" fill="#B9B3A5">TypeScript</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.30s" dur="0.45s" fill="freeze"/>
-    <rect x="140.0" y="56" width="104" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
+    <rect x="140.0" y="56" width="57" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
     <rect x="140.0" y="64" width="3" height="16" rx="1.5" fill="#E63946" fill-opacity="0.85"/>
-    <text x="155.0" y="78" class="m" font-size="13" fill="#B9B3A5">JavaScript</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.35s" dur="0.45s" fill="freeze"/>
-    <rect x="254.0" y="56" width="57" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
-    <rect x="254.0" y="64" width="3" height="16" rx="1.5" fill="#E63946" fill-opacity="0.85"/>
-    <text x="269.0" y="78" class="m" font-size="13" fill="#B9B3A5">Rust</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.40s" dur="0.45s" fill="freeze"/>
+    <text x="155.0" y="78" class="m" font-size="13" fill="#B9B3A5">Rust</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.35s" dur="0.45s" fill="freeze"/>
+    <rect x="207.2" y="56" width="104" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
+    <rect x="207.2" y="64" width="3" height="16" rx="1.5" fill="#E63946" fill-opacity="0.85"/>
+    <text x="222.2" y="78" class="m" font-size="13" fill="#B9B3A5">JavaScript</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.40s" dur="0.45s" fill="freeze"/>
     <rect x="321.2" y="56" width="57" height="32" rx="8" fill="#F2EAD9" fill-opacity="0.035" stroke="#F2EAD9" stroke-opacity="0.10"/>
     <rect x="321.2" y="64" width="3" height="16" rx="1.5" fill="#E63946" fill-opacity="0.85"/>
     <text x="336.2" y="78" class="m" font-size="13" fill="#B9B3A5">HTML</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.45s" dur="0.45s" fill="freeze"/>
