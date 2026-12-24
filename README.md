@@ -33,7 +33,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
   </p>
 </div>
 
-<img src="assets/stats.svg?v=afbe96573e" alt="stats" width="100%" />
+<img src="assets/stats.svg?v=282f4e725f" alt="stats" width="100%" />
 
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SamRonin&theme=radical&hide_border=true&background=101014&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=F2EAD9&dates=B9B3A5" width="48%" />
@@ -53,7 +53,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 <!-- AUTO:FEATURED — regenerated from the GitHub API by .github/workflows/update-profile.yml -->
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/SamRonin/dropshrink"><img src="assets/card_dropshrink.svg?v=491c2d865c" alt="dropshrink" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/downwise"><img src="assets/card_downwise.svg?v=4e9aee3ef7" alt="downwise" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/SamRonin/dropshrink"><img src="assets/card_dropshrink.svg?v=b47bcc834b" alt="dropshrink" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/downwise"><img src="assets/card_downwise.svg?v=4e9aee3ef7" alt="downwise" width="100%" /></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/SamRonin/profilepack"><img src="assets/card_profilepack.svg?v=981921de77" alt="profilepack" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/SamRonin/Page2LLM"><img src="assets/card_page2llm.svg?v=c08db46fbf" alt="Page2LLM" width="100%" /></a></td>
@@ -64,7 +64,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// The record
 
-<img src="assets/activity.svg?v=b4e58096e0" alt="contribution activity" width="100%" />
+<img src="assets/activity.svg?v=59836b9c30" alt="contribution activity" width="100%" />
 
 <img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
