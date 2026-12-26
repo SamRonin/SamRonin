@@ -6,8 +6,8 @@
 - **Bio:** Code ronin · building local-first, privacy-first tools — Chrome MV3, Tauri v2 + Rust, Persian-first UI. Zero telemetry.
 - **Location:** Tehran / Iran
 - **Public repos:** 5
-- **Contributions (52w):** 586
-- **Core languages:** TypeScript, Rust, JavaScript, HTML, Shell, CSS
+- **Contributions (52w):** 592
+- **Core languages:** TypeScript, Rust, JavaScript, Shell, HTML, CSS
 
 ## What he builds
 
