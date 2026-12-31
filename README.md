@@ -64,7 +64,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// The record
 
-<img src="assets/activity.svg?v=4863fbc3d3" alt="contribution activity" width="100%" />
+<img src="assets/activity.svg?v=6b43f3cda9" alt="contribution activity" width="100%" />
 
 <img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
