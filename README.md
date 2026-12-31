@@ -33,7 +33,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
   </p>
 </div>
 
-<img src="assets/stats.svg?v=8408192bc3" alt="stats" width="100%" />
+<img src="assets/stats.svg?v=9354e15bc7" alt="stats" width="100%" />
 
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SamRonin&theme=radical&hide_border=true&background=101014&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=F2EAD9&dates=B9B3A5" width="48%" />
@@ -64,7 +64,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// The record
 
-<img src="assets/activity.svg?v=6b43f3cda9" alt="contribution activity" width="100%" />
+<img src="assets/activity.svg?v=f3d6fd2497" alt="contribution activity" width="100%" />
 
 <img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
