@@ -64,7 +64,7 @@ Most of my work lives where **the browser** meets **native performance**: Chrome
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E63946" width="22" valign="middle" /> &nbsp;// The record
 
-<img src="assets/activity.svg?v=f3d6fd2497" alt="contribution activity" width="100%" />
+<img src="assets/activity.svg?v=191b443526" alt="contribution activity" width="100%" />
 
 <img src="assets/divider.svg?v=4b03d022f0" alt="" width="100%" />
 
@@ -124,7 +124,7 @@ sam@ronin:~$ status
 <br />
 
 <div align="center">
-  <img src="assets/footer.svg?v=399374a92b" alt="" width="100%" />
+  <img src="assets/footer.svg?v=e6dcab9b78" alt="" width="100%" />
   <br /><br />
   <samp>RONIN &nbsp;·&nbsp; build things &nbsp;·&nbsp; keep them local</samp>
 </div>
